@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import About from '../components/About';
 import Benefits from '../components/Benefits';
 import Gallery from '../components/Gallery';
-import PageCTA from '../components/PageCTA';
 import PageHero from '../components/PageHero';
 import TrustStrip from '../components/TrustStrip';
 import WhySolarDays from '../components/WhySolarDays';
@@ -36,10 +35,6 @@ export default function AboutUs() {
       <WhySolarDays />
       <Benefits />
       <Gallery />
-      <PageCTA
-        title="Have a property in mind?"
-        copy="Share a few details about your location and roof, and we can start a focused solar conversation."
-      />
     </>
   );
 }

@@ -1,6 +1,5 @@
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import PageCTA from '../components/PageCTA';
 import PageHero from '../components/PageHero';
 import SolarCalculator from '../components/SolarCalculator';
 
@@ -22,10 +21,6 @@ export default function CalculatorPage() {
         </Link>
       </PageHero>
       <SolarCalculator />
-      <PageCTA
-        title="Ready to turn the estimate into a real system?"
-        copy="Share your bill and location with us. We will check your roof, sanctioned load and consumption pattern before recommending a system."
-      />
     </>
   );
 }

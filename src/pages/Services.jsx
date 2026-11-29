@@ -1,7 +1,5 @@
 import { ArrowUpRight, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import HowSolarWorks from '../components/HowSolarWorks';
-import PageCTA from '../components/PageCTA';
 import PageHero from '../components/PageHero';
 import SolarSolutions from '../components/SolarSolutions';
 import TrustStrip from '../components/TrustStrip';
@@ -31,11 +29,6 @@ export default function Services() {
       </PageHero>
       <TrustStrip />
       <SolarSolutions />
-      <HowSolarWorks />
-      <PageCTA
-        title="Not sure which solar option fits?"
-        copy="Tell us whether this is for a home, shop or larger property. We will help you frame the right questions before you decide."
-      />
     </>
   );
 }

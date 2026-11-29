@@ -1,6 +1,5 @@
 import { ArrowUpRight, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import PageCTA from '../components/PageCTA';
 import PageHero from '../components/PageHero';
 import ProductCatalog from '../components/ProductCatalog';
 import TrustStrip from '../components/TrustStrip';
@@ -30,10 +29,6 @@ export default function Products() {
       </PageHero>
       <TrustStrip />
       <ProductCatalog />
-      <PageCTA
-        title="Need help narrowing it down?"
-        copy="A short WhatsApp message with your location, property type and rough electricity use is enough to start."
-      />
     </>
   );
 }

@@ -2,7 +2,6 @@ import Benefits from '../components/Benefits';
 import FeaturedSystems from '../components/FeaturedSystems';
 import Gallery from '../components/Gallery';
 import Hero from '../components/Hero';
-import HowSolarWorks from '../components/HowSolarWorks';
 import MapSection from '../components/MapSection';
 import SolarCalculator from '../components/SolarCalculator';
 import TrustStrip from '../components/TrustStrip';
@@ -16,7 +15,6 @@ export default function Home() {
       <TrustStrip />
       <FeaturedSystems />
       <Benefits />
-      <HowSolarWorks />
       <WhySolarDays />
       <Gallery />
       <MapSection />
