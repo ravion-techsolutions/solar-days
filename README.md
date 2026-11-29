@@ -6,8 +6,9 @@ A complete static React website for **Solar Days**, a solar energy solutions bus
 
 - Logo-driven white, blue and orange visual system with a utility bar and sticky header
 - Mobile-first responsive design with touch-friendly controls, tabbed hero and route-aware navigation
-- Separate page routes for Home, About Us, Services, Products and Contact
-- Hero, About, Solar Solutions, Benefits, How Solar Works, Why Solar Days, Gallery, Contact and Map sections
+- Separate page routes for Home, About Us, Services, Products, Calculator and Contact
+- Solar savings calculator using indicative KSEB tariff, system sizing and generation estimates
+- Hero, Solar Calculator, About, Benefits, How Solar Works, Why Solar Days, Gallery, Contact and Map sections
 - WhatsApp click-to-chat links, floating button and enquiry form integration
 - Google Maps embed and directions links generated from the business address
 - SEO metadata, Open Graph, Twitter metadata and LocalBusiness JSON-LD
@@ -87,8 +88,8 @@ src/
 │   └── logo/            Original-derived Solar Days logo and favicon
 ├── components/          Utility-bar navbar, tabbed Hero, page shell, sections, shared UI
 ├── data/                Business info, solutions, products and gallery data
-├── pages/               Home, AboutUs, Services, Products and Contact routes
-├── utils/               WhatsApp URL and enquiry message helpers
+├── pages/               Home, AboutUs, Services, Products, Calculator and Contact routes
+├── utils/               WhatsApp helpers and solar savings calculation logic
 ├── App.jsx              App shell, router, HelmetProvider, skip link
 ├── index.css            Tailwind layers and shared component styles
 └── main.jsx             React entry point
@@ -104,7 +105,7 @@ Google Maps links are generated from the configured address and do not require a
 
 ## Assets
 
-The Solar Days logo was derived from the provided business card asset and preserved without redesign. Photographic imagery is stored locally as optimized WebP files sourced from India-specific solar photography on Pexels. Stock photographs are illustrative and are not presented as actual Solar Days installations; replace them with company project photographs when available.
+The Solar Days logo was derived from the provided business card asset and preserved without redesign. Gallery imagery is stored locally as optimized WebP files from solar concept and project imagery, with credited Wikimedia Commons photography where used. Replace them with company project photographs when available.
 
 ## Deployment
 

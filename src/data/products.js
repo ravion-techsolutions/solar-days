@@ -1,6 +1,6 @@
-import homeImage from '../assets/images/home-1600.webp';
-import commercialImage from '../assets/images/commercial-1600.webp';
-import industrialImage from '../assets/images/industrial-1600.webp';
+import modernHomeImage from '../assets/images/Modern Solar-Powered Tropical Home.png';
+import tropicalRooftopsImage from '../assets/images/Solar Rooftops Among Tropical Palms.png';
+import tropicalSolarFarmImage from '../assets/images/Tropical Solar Farm and Factory.png';
 import moduleImage from '../assets/images/closeup-1200.webp';
 import rooftopImage from '../assets/images/rooftop-1600.webp';
 import systemsImage from '../assets/images/systems-1600.webp';
@@ -17,8 +17,8 @@ export const products = [
       'A rooftop solar conversation shaped around your home, available roof area and the way your household uses electricity.',
     suitable: 'Houses, apartments and villas',
     points: ['Site and roof discussion', 'System options explained in plain language', 'Clear next steps before you decide'],
-    image: homeImage,
-    alt: 'Solar panels covering the roof of a home in Srinagar, India',
+    image: modernHomeImage,
+    alt: 'Modern solar-powered tropical home',
   },
   {
     id: 'commercial-rooftop-solar',
@@ -29,8 +29,8 @@ export const products = [
       'Solar options for shops, offices and commercial buildings, with the conversation focused on your site and energy use.',
     suitable: 'Shops, offices and commercial buildings',
     points: ['Rooftop suitability discussion', 'Residential and commercial use cases', 'Enquiry support from first contact'],
-    image: commercialImage,
-    alt: 'Solar panels across a solar farm in India',
+    image: tropicalRooftopsImage,
+    alt: 'Solar rooftops among tropical palms',
   },
   {
     id: 'industrial-solar-arrays',
@@ -41,8 +41,8 @@ export const products = [
       'An overview of larger solar installations and how wide-area panel arrays can form part of a long-term energy plan.',
     suitable: 'Industrial sites and large properties',
     points: ['Large-format solar imagery for reference', 'Scalable system conversations', 'Site-specific guidance'],
-    image: industrialImage,
-    alt: 'Large solar farm in India with mountains in the background',
+    image: tropicalSolarFarmImage,
+    alt: 'Tropical solar farm beside a factory',
   },
   {
     id: 'solar-pv-modules',

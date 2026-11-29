@@ -84,10 +84,6 @@ export default function ProductCatalog() {
             </Reveal>
           ))}
         </div>
-
-        <p className="mt-8 text-xs leading-6 text-muted">
-          Product photography is illustrative and is not presented as an installation completed by Solar Days.
-        </p>
       </div>
     </section>
   );

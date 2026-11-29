@@ -73,8 +73,6 @@ export default function SolarSolutions() {
             );
           })}
         </div>
-
-        <p className="mt-6 text-xs text-muted">Images shown are illustrative.</p>
       </div>
     </section>
   );

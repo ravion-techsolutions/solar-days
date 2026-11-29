@@ -7,6 +7,7 @@ import SEO from './components/SEO';
 import ScrollManager from './components/ScrollManager';
 import WhatsAppButton from './components/WhatsAppButton';
 import AboutUs from './pages/AboutUs';
+import CalculatorPage from './pages/Calculator';
 import Contact from './pages/Contact';
 import Home from './pages/Home';
 import Products from './pages/Products';
@@ -31,6 +32,7 @@ export default function App() {
             <Route path="/about" element={<AboutUs />} />
             <Route path="/services" element={<Services />} />
             <Route path="/products" element={<Products />} />
+            <Route path="/calculator" element={<CalculatorPage />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

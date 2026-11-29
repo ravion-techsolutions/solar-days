@@ -134,16 +134,12 @@ export default function Hero() {
                 alt={slide.alt}
                 className="aspect-[4/3] w-full object-cover sm:aspect-[16/11]"
               />
-              <div className="pointer-events-none absolute inset-0 bg-solar-panel bg-panel opacity-90" aria-hidden="true" />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-900/25 via-transparent to-transparent" aria-hidden="true" />
               <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3 sm:bottom-6 sm:left-6 sm:right-6">
                 <div className="rounded-xl border border-white/40 bg-white/85 px-4 py-3 backdrop-blur-md">
                   <p className="text-[0.68rem] font-bold uppercase tracking-widest text-orange">{slide.label}</p>
                   <p className="mt-1 text-base font-bold text-navy sm:text-lg">{slide.title}</p>
                 </div>
-                <span className="hidden rounded-full border border-white/60 bg-white/85 px-3 py-1.5 text-[0.68rem] font-semibold text-navy backdrop-blur-md sm:inline-flex">
-                  Illustrative imagery
-                </span>
               </div>
             </div>
           </div>

@@ -31,6 +31,11 @@ const routeMeta = {
     description:
       'Contact Solar Days in Azhikode, Kannur, Kerala. Call, message on WhatsApp or send an enquiry about your solar plans.',
   },
+  '/calculator': {
+    title: `Solar Savings Calculator | ${baseTitle}`,
+    description:
+      'Estimate rooftop solar system size, yearly generation and electricity bill savings in Kerala with the Solar Days solar savings calculator.',
+  },
 };
 
 export default function SEO() {

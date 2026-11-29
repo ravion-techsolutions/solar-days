@@ -63,7 +63,6 @@ export default function FeaturedSystems() {
             </Reveal>
           ))}
         </div>
-        <p className="mt-7 text-xs text-muted">Images shown are illustrative and are not presented as Solar Days installations.</p>
       </div>
     </section>
   );

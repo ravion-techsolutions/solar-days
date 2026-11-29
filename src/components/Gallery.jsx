@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, Images, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { galleryImages } from '../data/gallery';
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
@@ -36,21 +36,11 @@ export default function Gallery() {
   return (
     <section id="gallery" className="section bg-white">
       <div className="container-custom">
-        <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-          <SectionHeading
-            eyebrow="Solar showcase"
-            title="A closer look at solar in everyday spaces"
-            copy="A visual collection of rooftops, homes and solar details that show what clean energy can look like."
-          />
-          <span className="inline-flex items-center gap-2 self-start rounded-full border border-line bg-mist px-4 py-2 text-xs font-medium text-muted">
-            <Images className="h-4 w-4 text-royal" aria-hidden="true" />
-            Illustrative imagery
-          </span>
-        </div>
-
-        <p className="mt-5 text-xs leading-6 text-muted">
-          These photographs are illustrative and may not represent installations completed by Solar Days.
-        </p>
+        <SectionHeading
+          eyebrow="Solar showcase"
+          title="A closer look at solar in everyday spaces"
+          copy="A visual collection of homes, rooftops and large-scale solar spaces that show what clean energy can look like."
+        />
 
         <div className="mt-10 columns-1 gap-4 sm:columns-2 lg:columns-3">
           {galleryImages.map((image, index) => (
@@ -117,7 +107,40 @@ export default function Gallery() {
             <div className="mt-4 flex items-center justify-between gap-4 text-white">
               <div>
                 <p className="text-sm font-semibold">{activeImage.caption}</p>
-                <p className="mt-1 text-xs text-white/60">Illustrative imagery</p>
+                {activeImage.credit ? (
+                  <p className="mt-1 text-xs text-white/60">
+                    Photo:{' '}
+                    {activeImage.sourceUrl ? (
+                      <a
+                        href={activeImage.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline decoration-white/40 underline-offset-2 transition-colors hover:text-white"
+                      >
+                        {activeImage.credit}
+                      </a>
+                    ) : (
+                      activeImage.credit
+                    )}
+                    {activeImage.licence ? (
+                      <>
+                        {' · '}
+                        {activeImage.licenceUrl ? (
+                          <a
+                            href={activeImage.licenceUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline decoration-white/40 underline-offset-2 transition-colors hover:text-white"
+                          >
+                            {activeImage.licence}
+                          </a>
+                        ) : (
+                          activeImage.licence
+                        )}
+                      </>
+                    ) : null}
+                  </p>
+                ) : null}
               </div>
               <p className="text-xs font-medium text-white/70">
                 {activeIndex + 1} / {galleryImages.length}

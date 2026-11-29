@@ -3,7 +3,7 @@ import WhatsAppIcon from './WhatsAppIcon';
 
 export default function WhatsAppButton() {
   return (
-    <div className="group fixed bottom-5 right-5 z-[60] sm:bottom-7 sm:right-7">
+    <div className="group fixed bottom-[calc(1.25rem_+_env(safe-area-inset-bottom))] right-[calc(1.25rem_+_env(safe-area-inset-right))] z-[60] sm:bottom-[calc(1.75rem_+_env(safe-area-inset-bottom))] sm:right-[calc(1.75rem_+_env(safe-area-inset-right))]">
       <a
         href={buildWhatsAppUrl()}
         target="_blank"
